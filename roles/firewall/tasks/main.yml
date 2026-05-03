@@ -1,0 +1,8 @@
+- name: Allow HTTP
+  firewalld:
+    port: 80/tcp
+    permanent: yes
+    state: enabled
+
+- name: Reload firewall
+  command: firewall-cmd --reload

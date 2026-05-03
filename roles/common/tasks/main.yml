@@ -1,0 +1,11 @@
+- name: Create user
+  user:
+    name: deploy_user
+    state: present
+  tags: user
+
+- name: Install git
+  yum:
+    name: git
+    state: present
+  tags: packages
