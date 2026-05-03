@@ -1,6 +1,8 @@
-- name: Install MySQL
+- name: Install MySQL and dependencies
   yum:
-    name: mysql-server
+    name:
+      - mysql-server
+      - python3-PyMySQL
     state: present
 
 - name: Start MySQL
